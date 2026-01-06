@@ -1,0 +1,65 @@
+{
+  "a_roll_duration_sec": 65,
+  "transcript": [
+    {
+      "start": 6.5,
+      "end": 14,
+      "text": "Street food hum sab khate hain, but quality pe dhyaan dena zaroori hai."
+    },
+    {
+      "start": 14,
+      "end": 22,
+      "text": "Open food aur hygiene issues humari health affect kar sakte hain."
+    },
+    {
+      "start": 22,
+      "end": 30,
+      "text": "Takeaway food bhi safe hona chahiye."
+    },
+    {
+      "start": 30,
+      "end": 40,
+      "text": "Ghar ka clean aur fresh food ek better option hota hai."
+    },
+    {
+      "start": 40,
+      "end": 55,
+      "text": "Cafe ya restaurants choose karte waqt cleanliness dekhein."
+    },
+    {
+      "start": 55,
+      "end": 65,
+      "text": "Healthy choices aaj banayenge toh future safe rahega."
+    }
+  ],
+  "insertions": [
+    {
+      "start_sec": 14,
+      "duration_sec": 3,
+      "broll_id": "broll_3",
+      "confidence": 0.85,
+      "reason": "Speaker mentions hygiene issues with open food"
+    },
+    {
+      "start_sec": 22,
+      "duration_sec": 3,
+      "broll_id": "broll_2",
+      "confidence": 0.82,
+      "reason": "Discussion about takeaway food safety"
+    },
+    {
+      "start_sec": 30,
+      "duration_sec": 3,
+      "broll_id": "broll_4",
+      "confidence": 0.88,
+      "reason": "Clean home-cooked food is suggested"
+    },
+    {
+      "start_sec": 40,
+      "duration_sec": 3,
+      "broll_id": "broll_5",
+      "confidence": 0.8,
+      "reason": "Choosing clean cafes or restaurants"
+    }
+  ]
+}

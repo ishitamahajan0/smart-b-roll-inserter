@@ -1,0 +1,7 @@
+openai
+whisper
+ffmpeg-python
+numpy
+scikit-learn
+fastapi
+uvicorn
